@@ -1,1 +1,1 @@
-[테스트](README.md)
+[테스트](./README.md)
